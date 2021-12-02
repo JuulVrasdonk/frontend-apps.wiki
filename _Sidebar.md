@@ -9,5 +9,5 @@
 - [Linting & deploying your React app](https://github.com/JuulVrasdonk/frontend-apps/wiki/linting-deploying)
 - [Peer feedback](https://github.com/JuulVrasdonk/frontend-apps/wiki/No-lectures-peer-feedback)
 - [Measuring & improving the performance of your app](https://github.com/JuulVrasdonk/frontend-apps/wiki/measuring-performance)
-- [Last-minute panic coaching(https://github.com/JuulVrasdonk/frontend-apps/wiki/panic-coaching)
+- [Last-minute panic coaching](https://github.com/JuulVrasdonk/frontend-apps/wiki/panic-coaching)
 - [Assessment](https://github.com/JuulVrasdonk/frontend-apps/wiki/Assessment)
