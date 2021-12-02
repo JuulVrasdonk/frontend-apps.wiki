@@ -2,7 +2,7 @@
 - [Introduction to Frameworks + React 101: create a project](https://github.com/JuulVrasdonk/frontend-apps/wiki/Introduction-to-Frameworks)
 - [React 101: Packages, Components & Elements](https://github.com/JuulVrasdonk/frontend-apps/wiki/packages-components-elements)
 - [React 101: using D3 w/React + FDND guest lecture on ThreeJS & WebGL](https://github.com/JuulVrasdonk/frontend-apps/wiki/d3-and-react)
-- [React 101: Routes & States(https://github.com/JuulVrasdonk/frontend-apps/wiki/routes-states)
+- [React 101: Routes & States](https://github.com/JuulVrasdonk/frontend-apps/wiki/routes-states)
 - [React 101: developer tools & typescript](https://github.com/JuulVrasdonk/frontend-apps/wiki/typescript)
 
 ## WEEK 2 📆:
